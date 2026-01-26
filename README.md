@@ -2,6 +2,8 @@
 
 This repository documents my daily learning and hands-on work from the **Google × Kaggle 5-Day AI Agents Intensive**, a course designed by Google’s ML researchers and engineers. The program explores how to build, evaluate, and deploy AI agents using Google’s Agent Development Kit (ADK) and Gemini models.
 
+Course Link: [5-day-agents](https://www.kaggle.com/learn-guide/5-day-agents)
+
 Each day focuses on a specific concept and implementation area within agentic AI, moving from foundational theory to production-grade agent systems.
 
 ---
